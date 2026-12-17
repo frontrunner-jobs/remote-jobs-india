@@ -1,12 +1,12 @@
 # Remote jobs open to people in India (updated every 6 hours)
 
-Remote roles for experienced people, mid level and up, where the employer says people in India may apply: India is on the employer's list of countries, or the employer opens the role to anyone, anywhere. Posted in the last 30 days, from company career sites and job boards. **229 roles** right now: first the roles listed outside India, then those listed in India.
+Remote roles for experienced people, mid level and up, where the employer says people in India may apply: India is on the employer's list of countries, or the employer opens the role to anyone, anywhere. Posted in the last 30 days, from company career sites and job boards. **231 roles** right now: first the roles listed outside India, then those listed in India.
 
-Last updated: 2026-12-17 12:48:58 UTC
+Last updated: 2026-12-17 13:27:39 UTC
 
 Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=remote-jobs-india). Each link opens the job on Frontrunner Jobs, where you can read the full description, see who may apply, and apply. Pay is shown as the employer states it, in its own currency, where it states one.
 
-### Roles listed outside India (79)
+### Roles listed outside India (81)
 
 | Company | Role | Level | Place | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,8 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Camunda | Senior GSI Partner Director- EMEA | senior | Remote | - | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/camunda-senior-gsi-partner-director-emea-1oc7o?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | RELX | Senior Data Analyst II | senior | Remote | - | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/relx-senior-data-analyst-ii-1sg1z?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Jobgether | Software Engineer, Full-stack (React / TypeScript + Java) | mid | Remote | €55,000 a year | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-software-engineer-full-stack-react-typescript-java-1rcg5?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
+| Gallagher | AI Engineer | mid | Remote | - | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/gallagher-ai-engineer-1s6n4?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
+| Versatile.club | Software Engineer (AI / Automation) | mid | Remote | - | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/versatile-club-software-engineer-ai-automation-1s6n7?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | System Six | Enterprise Account Manager | manager | Remote, IN | - | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/system-six-enterprise-account-manager-india-work-from-home-1sjqc?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Jobgether | Full-stack Engineer | mid | Remote | ₹3,800,000 – ₹8,000,000 a year | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-full-stack-engineer-1rcgo?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Jobgether | Machine Learning Engineer | mid | Canada | - | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-machine-learning-engineer-1qri6?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
