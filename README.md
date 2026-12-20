@@ -2,7 +2,7 @@
 
 Remote roles for experienced people, mid level and up, where the employer says people in India may apply: India is on the employer's list of countries, or the employer opens the role to anyone, anywhere. Posted in the last 30 days, from company career sites and job boards. **231 roles** right now: first the roles listed outside India, then those listed in India.
 
-Last updated: 2026-12-20 12:14:49 UTC
+Last updated: 2026-12-20 17:22:24 UTC
 
 Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=remote-jobs-india). Each link opens the job on Frontrunner Jobs, where you can read the full description, see who may apply, and apply. Pay is shown as the employer states it, in its own currency, where it states one.
 
@@ -112,7 +112,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Kotak Mahindra Bank | Circle Manager Distribution-Government Business_TASC-Government Business_0434__1028757_HRR | manager | Karnataka, India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/kotak-mahindra-bank-circle-manager-distribution-government-business-tasc-government-1uvai?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Diverse Lynx | Senior Data Engineer | senior | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/diverse-lynx-senior-data-engineer-1urlw?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Diverse Lynx | Full Stack Engineer | mid | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/diverse-lynx-full-stack-engineer-1urls?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
-| Cprime | Customer Success Manager – Learning | manager | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/cprime-customer-success-manager-learning-1uohb?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | CloudLabs | SAP Project Lead - EWM & LE | senior | Remote, India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/cloudlabs-sap-project-lead-ewm-le-1umn3?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Manager | Business Development - AI Services - AI/Data Annotation | mid | Gurgaon/Gurugram, India · Gurgaon, India | ₹2,000,000 – ₹2,500,000 a year | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/manager-business-development-ai-services-ai-data-annotation-1umn1?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Syneoshealth | Clinical Operations Manager, FSP 360, India, Home Based | manager | IND-Remote, India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/syneoshealth-clinical-operations-manager-fsp-360-india-home-based-1ue8i?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
@@ -121,6 +120,7 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Deloitte India (USI) | Firm Assistant Manager, Cyber Engineering- AI Identity Engineer | manager | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/deloitte-india-usi-firm-assistant-manager-cyber-engineering-ai-identity-engineer-1u8iu?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Tandems | Software Engineer (Fullstack) | mid | Noida, Uttar Pradesh, India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/tandems-software-engineer-fullstack-1u7u7?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | 10decoders | SAP Test Automation Engineer | senior | Bengaluru, India · Tamil Nadu, India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/10decoders-sap-test-automation-engineer-1rgm5?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
+| Optum | Technical Product Manager | manager | Eden Prairie, United States · Hyderabad, India | $72,800 – $130,000 a year | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/optum-technical-product-manager-1fwfh?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | AgileEngine | Lead Artificial Intelligence Engineer | senior | Vileparle West, India · Mumbai, India · Gurgaon/Gurugram, India · Gurgaon, India · Hussainialam, India · Hyderabad, India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/agileengine-lead-artificial-intelligence-engineer-id87377-1d2jy?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | JustAnswer | Senior Manager, AI Digital Marketing | senior | India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/justanswer-senior-manager-ai-digital-marketing-1ubvc?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | ALEGEUS | Principal Product Manager, AI | principal | BANGALORE, India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/alegeus-principal-product-manager-ai-1uw8a?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
@@ -176,7 +176,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Turing Global India | Dermatologist | mid | Bengaluru, India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/turing-global-india-dermatologist-1twi7?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | BP | Payroll Subject Matter Expert | senior | Pune, India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/bp-payroll-subject-matter-expert-1tv7j?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Gomotive | Security Engineer (Product Security) | mid | India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/gomotive-security-engineer-product-security-1trlj?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
-| Jobgether | Technical Account Manager | manager | remote India, India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-technical-account-manager-1thf4?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Jobgether | Supervisor Finance (GL Accounting) | senior | remote India, India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-supervisor-finance-gl-accounting-1thf3?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Jobgether | Senior SAP SuccessFactors Consultant-Indian | senior | remote India, India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-senior-sap-successfactors-consultant-indian-1thf2?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Jobgether | Senior SAP ATTP Developer | senior | remote India, India | ₹2,000,000 – ₹2,500,000 a year | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-senior-sap-attp-developer-1thf1?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
@@ -246,6 +245,7 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Zelis | Lead Engineer - Cloud Engineering | senior | Telangana, India | - | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/zelis-lead-engineer-cloud-engineering-1tm5p?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | CAI | Power BI Developer | mid | India | - | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/cai-power-bi-developer-1tivb?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Jobgether | Integrations Lead | senior | remote India, India | - | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-integrations-lead-1thfg?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
+| Jobgether | Independent Member | senior | remote India, India | - | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-independent-member-1thff?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 
 ---
 
