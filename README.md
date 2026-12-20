@@ -1,15 +1,17 @@
 # Remote jobs open to people in India (updated every 6 hours)
 
-Remote roles for experienced people, mid level and up, where the employer says people in India may apply: India is on the employer's list of countries, or the employer opens the role to anyone, anywhere. Posted in the last 30 days, from company career sites and job boards. **231 roles** right now: first the roles listed outside India, then those listed in India.
+Remote roles for experienced people, mid level and up, where the employer says people in India may apply: India is on the employer's list of countries, or the employer opens the role to anyone, anywhere. Posted in the last 30 days, from company career sites and job boards. **232 roles** right now: first the roles listed outside India, then those listed in India.
 
-Last updated: 2026-12-20 17:22:24 UTC
+Last updated: 2026-12-20 21:37:32 UTC
 
 Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=remote-jobs-india). Each link opens the job on Frontrunner Jobs, where you can read the full description, see who may apply, and apply. Pay is shown as the employer states it, in its own currency, where it states one.
 
-### Roles listed outside India (81)
+### Roles listed outside India (82)
 
 | Company | Role | Level | Place | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| OpenTrain AI | Engineering Machine Learning Expert (English) | senior | United Arab Emirates | $150 an hour | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/opentrain-ai-engineering-machine-learning-expert-english-1v78a?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
+| OpenTrain AI | Applied Mathematics Machine Learning Expert | senior | United Arab Emirates | $150 an hour | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/opentrain-ai-applied-mathematics-machine-learning-expert-1v78c?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | G2i | DevOps Engineer | mid | Unknown | $46 an hour | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/g2i-devops-engineer-1c1hc?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Dataquad | Full-Stack Engineer - React.js/NestJS | mid | Remote | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/dataquad-full-stack-engineer-react-js-nestjs-1u7tk?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Jobgether | Senior Business Intelligence Analyst (US Healthcare) | senior | Remote | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-senior-business-intelligence-analyst-us-healthcare-1u4w6?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
@@ -90,13 +92,14 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Jobgether | Talent Acquisition Partner | senior | Remote | $57,500 – $97,500 a year | 2026-12-11 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-talent-acquisition-partner-1nizy?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Jobgether | Territory Sales Officer | mid | Remote | $75,000 – $150,000 a year | 2026-12-11 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-territory-sales-officer-1nize?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | OpenUnit | Software Engineer | senior | Remote | - | 2026-12-11 | [View and apply](https://jobsfrontrunner.com/jobs/openunit-software-engineer-1nb7n?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
-| Kasa | Regional Sales Manager | manager | United States | $82,000 – $100,000 a year | 2026-12-11 | [View and apply](https://jobsfrontrunner.com/jobs/kasa-regional-sales-manager-1nau7?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 
 ### Roles listed in India (150)
 
 | Company | Role | Level | Place | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| Lingaro | Supply Chain Senior Business Analyst / Consultant | senior | India | - | 2026-12-20 | [View and apply](https://jobsfrontrunner.com/jobs/lingaro-supply-chain-senior-business-analyst-consultant-1v9aj?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Aventra.AI | Python AI Backend Developer (GenAI / LLM / RAG) | mid | India | - | 2026-12-20 | [View and apply](https://jobsfrontrunner.com/jobs/aventra-ai-python-ai-backend-developer-genai-llm-rag-1v1e1?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
+| The Convergence Foundation | Product Manager | manager | Delhi, India · Remote, India | - | 2026-12-20 | [View and apply](https://jobsfrontrunner.com/jobs/the-convergence-foundation-product-manager-1v7e8?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Porch | Senior Security Engineer | senior | India | ₹2,625,000 – ₹3,675,000 a year | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/porch-senior-security-engineer-1uxep?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Lean IT Inc. | Kubernetes Devops Engineer (3+ years experience) | mid | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/lean-it-inc-kubernetes-devops-engineer-3-years-experience-1v0s2?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Aventra AI | Python AI Backend Developer | mid | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/aventra-ai-python-ai-backend-developer-1v0sj?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
@@ -105,7 +108,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Tekgeminus | Full Stack Developer - .NET & IBM Maximo | senior | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/tekgeminus-full-stack-developer-net-ibm-maximo-1v1es?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Redient Security | Senior .NET Developer | senior | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/redient-security-senior-net-developer-1v1ev?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | PwC Acceleration Center India | TOT ERP Delivery Manager | manager | Bengaluru, India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/pwc-acceleration-center-india-tot-erp-delivery-manager-1uvu6?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
-| Cube Hub Inc. | Sap Supply Chain Business Analyst | mid | Bengaluru, India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/cube-hub-inc-sap-supply-chain-business-analyst-bangalore-india-1uyzx?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Circana | Client Service Manager, India | manager | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/circana-client-service-manager-india-remote-1uymj?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Darize | Quality Assurance & Testing Specialist | senior | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/darize-quality-assurance-testing-specialist-1v1f3?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Databricks | Manager/Sr Manager, FDE | senior | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/databricks-manager-sr-manager-fde-1ui0o?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
@@ -119,6 +121,7 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | CPRI | Senior ServiceNow Technical Consultant | senior | Hyderabad, India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/cpri-senior-servicenow-technical-consultant-1u8kj?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Deloitte India (USI) | Firm Assistant Manager, Cyber Engineering- AI Identity Engineer | manager | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/deloitte-india-usi-firm-assistant-manager-cyber-engineering-ai-identity-engineer-1u8iu?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Tandems | Software Engineer (Fullstack) | mid | Noida, Uttar Pradesh, India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/tandems-software-engineer-fullstack-1u7u7?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
+| 10decoders | Business Analyst | mid | India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/10decoders-business-analyst-1u4wk?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | 10decoders | SAP Test Automation Engineer | senior | Bengaluru, India · Tamil Nadu, India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/10decoders-sap-test-automation-engineer-1rgm5?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Optum | Technical Product Manager | manager | Eden Prairie, United States · Hyderabad, India | $72,800 – $130,000 a year | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/optum-technical-product-manager-1fwfh?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | AgileEngine | Lead Artificial Intelligence Engineer | senior | Vileparle West, India · Mumbai, India · Gurgaon/Gurugram, India · Gurgaon, India · Hussainialam, India · Hyderabad, India | - | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/agileengine-lead-artificial-intelligence-engineer-id87377-1d2jy?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
@@ -129,7 +132,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Turnitin | Business Intelligence Analyst, Revenue Operations (India Remote) - Hours 1-9pm I | senior | India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/turnitin-business-intelligence-analyst-revenue-operations-india-remote-hours-1-1i4ku?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | KodeKloud | Product Designer | mid | India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/kodekloud-product-designer-1so1v?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Apollo | Principal Technical Recruiter | principal | India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/apollo-principal-technical-recruiter-1uxwt?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
-| Autodesk | Sr. Manager Sales Strategy & Planning | senior | United States · Mumbai Metropolitan Region, India · Mumbai, India | $138,400 – $248,050 a year | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/autodesk-sr-manager-sales-strategy-planning-1obx2?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | SSMT Solutions | Senior SAP Consultant | senior | India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/ssmt-solutions-senior-sap-consultant-1tzx6?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Kake | Senior Full Stack Engineer (Ruby on Rails) | senior | Chennai, India · Mumbai, India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/kake-senior-full-stack-engineer-ruby-on-rails-remote-1u8yu?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Sunrise Systems, Inc. | SAP S/4HANA - Supply Chain Business Analyst | mid | Bengaluru, India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/sunrise-systems-inc-sap-s-4hana-supply-chain-business-analyst-1u7c6?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
@@ -141,7 +143,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Flexiple | AI Backend Engineer | mid | India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/flexiple-ai-backend-engineer-1uz14?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Quickmoca | Full-Stack AI Engineer (React + NestJS) | mid | India | ₹150,000 – ₹200,000 a month | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/quickmoca-full-stack-ai-engineer-react-nestjs-india-1uyzt?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | EPAM | Lead Python Developer with AWS | senior | Coimbatore, India · Chennai, India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/epam-lead-python-developer-with-aws-1u9su?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
-| Oshkosh | Sales Director | director | India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/oshkosh-sales-director-1u2km?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | GE Aerospace | Lead Manufacturing Engineer – Sourced Hardware | senior | Bengaluru, India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/ge-aerospace-lead-manufacturing-engineer-sourced-hardware-1t30v?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | Gold Standard | IT Operations Manager | manager | IN · India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/gold-standard-it-operations-manager-1u596?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
 | EPAM | Senior Front-End Developer (Python, Streamlit) | senior | Chennai, India | - | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/epam-senior-front-end-developer-python-streamlit-1u9sz?utm_source=github&utm_medium=api&utm_campaign=remote-jobs-india) |
