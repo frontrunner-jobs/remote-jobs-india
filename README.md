@@ -2,7 +2,7 @@
 
 Remote roles for experienced people, mid level and up, where the employer says people in India may apply: India is on the employer's list of countries, or the employer opens the role to anyone, anywhere. Posted in the last 30 days, from company career sites and job boards. **219 roles** right now: first the roles listed outside India, then those listed in India.
 
-Last updated: 2026-12-30 19:31:32 UTC
+Last updated: 2026-12-31 06:19:53 UTC
 
 Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=remote-jobs-india). Each link opens the job on Frontrunner Jobs, where you can read the full description, see who may apply, and apply. Pay is shown as the employer states it, in its own currency, where it states one.
 
